@@ -421,5 +421,5 @@ The API returns a JSON response containing the AI-generated summary. The summary
 IMAGE - Authencation Token
 ![Authentication Token](docs/image/6.%20AUTHENCATION%20TOKEN.png)image: request and summary response
 
-IMAGE : FINAL RESULT
+IMAGE : FINAL RESULT : request and summarized response
 ![Final Request and Summarized Response](docs/image/7.%20FINAL%20REQUEST%20AND%20SUMMARIZED%20RESPONSE.png)
