@@ -30,8 +30,8 @@ public class SummaryService {
 
                     Customer complaint:
                     """ + complaint)
-                .call()
-                .content();
+                .call()//Send this request to the AI and get its response
+                .content();//extract content from result
     }
 
 }
